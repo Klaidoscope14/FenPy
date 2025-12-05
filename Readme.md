@@ -63,7 +63,7 @@ pytest -q
 
 ## Build C++ Backend (pybind11)
 
-# This method will use C++ backend , greatly increasing speed
+## This method will use C++ backend , greatly increasing speed
 
 Improves performance for large-scale or low-latency use.
 
